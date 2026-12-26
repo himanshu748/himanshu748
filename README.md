@@ -6,6 +6,19 @@ I build practical AI agents and developer-facing software, then document the arc
 
 [Portfolio](https://himanshu748.com) · [Engineering case studies](https://himanshu748.com/builds/) · [DevRel portfolio](https://himanshu748.online/) · [Writing](https://dev.to/himanshu_748) · [LinkedIn](https://www.linkedin.com/in/himanshu748/) · [Resume](./resume/Himanshu_Kumar_DevRel_Resume.pdf)
 
+## Open-source tools to try and contribute to
+
+I'm focusing active maintenance on four developer tools with reproducible local workflows. Each is independent; pick the one that matches your work.
+
+| Project | What you can try | Contributor starting point |
+| --- | --- | --- |
+| [Memory-PR](https://github.com/himanshu748/memory-pr) | Review changes to a shared agent-memory graph before merging. [Installable CLI](https://pypi.org/project/mempr/) and [browser walkthrough](https://memory-pr.vercel.app/#walkthrough). | [Good first issues](https://github.com/himanshu748/memory-pr/labels/good%20first%20issue) · [Contributing](https://github.com/himanshu748/memory-pr/blob/main/CONTRIBUTING.md) |
+| [ContextFirewall](https://github.com/himanshu748/ContextFirewall) | Inspect the quality of recalled agent memory with a self-hostable MCP server. | [Contributing](https://github.com/himanshu748/ContextFirewall/blob/main/CONTRIBUTING.md) |
+| [AgentBench](https://github.com/himanshu748/agentbench) | Exercise prompt behavior tests in local mock mode, then add a model provider if needed. | [Quickstart](https://github.com/himanshu748/agentbench#quickstart) · [Issues](https://github.com/himanshu748/agentbench/issues) |
+| [DevSwarm](https://github.com/himanshu748/devswarm) | Explore a local multi-agent observability workbench; run contributor checks without provider credentials. | [Contributing](https://github.com/himanshu748/devswarm/blob/main/CONTRIBUTING.md) · [Good first issues](https://github.com/himanshu748/devswarm/contribute) |
+
+These are early-stage projects, not enterprise support guarantees. Feedback about installation, documentation, and real workflows is particularly valuable.
+
 ## Selected work
 
 **AI agents and developer infrastructure**
