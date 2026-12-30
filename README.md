@@ -1,60 +1,52 @@
 # Himanshu Kumar
 
-**AI agent engineering · Developer tools · Product engineering · DevRel**
+I build open-source tools for **testing and debugging AI agents**. They help developers review what an agent remembers, test its responses, and trace failures.
 
-I build practical AI agents and developer-facing software, then document the architecture, trade-offs, and failures so other developers can reproduce the work. Open to engineering, integration, and technical writing contracts.
+[Portfolio](https://himanshu748.com) · [Case studies](https://himanshu748.com/builds/) · [DevRel portfolio](https://himanshu748.online/) · [Resume](./resume/Himanshu_Kumar_DevRel_Resume.pdf) · [Email](mailto:jhahimanshu653@gmail.com)
 
-[Portfolio](https://himanshu748.com) · [Engineering case studies](https://himanshu748.com/builds/) · [DevRel portfolio](https://himanshu748.online/) · [Writing](https://dev.to/himanshu_748) · [LinkedIn](https://www.linkedin.com/in/himanshu748/) · [Resume](./resume/Himanshu_Kumar_DevRel_Resume.pdf)
+**[Sponsor my work on GitHub](https://github.com/sponsors/himanshu748)** to help cover test runs and hosting for public demos.
 
-## Open-source tools to try and contribute to
+## Start with [Memory-PR](https://github.com/himanshu748/memory-pr)
 
-I'm focusing active maintenance on four developer tools with reproducible local workflows. Each is independent; pick the one that matches your work.
+Git can merge two changes cleanly and still drop a link between facts in an agent’s memory. Memory-PR checks the graph before you merge and shows which rule failed.
 
-| Project | What you can try | Contributor starting point |
-| --- | --- | --- |
-| [Memory-PR](https://github.com/himanshu748/memory-pr) | Review changes to a shared agent-memory graph before merging. [Installable CLI](https://pypi.org/project/mempr/) and [browser walkthrough](https://memory-pr.vercel.app/#walkthrough). | [Good first issues](https://github.com/himanshu748/memory-pr/labels/good%20first%20issue) · [Contributing](https://github.com/himanshu748/memory-pr/blob/main/CONTRIBUTING.md) |
-| [ContextFirewall](https://github.com/himanshu748/ContextFirewall) | Inspect the quality of recalled agent memory with a self-hostable MCP server. | [Contributing](https://github.com/himanshu748/ContextFirewall/blob/main/CONTRIBUTING.md) |
-| [AgentBench](https://github.com/himanshu748/agentbench) | Exercise prompt behavior tests in local mock mode, then add a model provider if needed. | [Quickstart](https://github.com/himanshu748/agentbench#quickstart) · [Issues](https://github.com/himanshu748/agentbench/issues) |
-| [DevSwarm](https://github.com/himanshu748/devswarm) | Explore a local multi-agent observability workbench; run contributor checks without provider credentials. | [Contributing](https://github.com/himanshu748/devswarm/blob/main/CONTRIBUTING.md) · [Good first issues](https://github.com/himanshu748/devswarm/contribute) |
+[Try the browser walkthrough](https://memory-pr.vercel.app/#walkthrough) without an API key, or install [`mempr` from PyPI](https://pypi.org/project/mempr/) with `pip install mempr` and run `mempr demo`.
 
-These are early-stage projects, not enterprise support guarantees. Feedback about installation, documentation, and real workflows is particularly valuable.
+[Review your first change](https://github.com/himanshu748/memory-pr/blob/main/docs/first-review.md) · [Contribute to Memory-PR](https://github.com/himanshu748/memory-pr/blob/main/CONTRIBUTING.md)
 
-## Selected work
+## More tools I’m building
 
-**AI agents and developer infrastructure**
+These projects are early in development. I welcome bug reports with steps to reproduce them.
 
-- **[OmniDev](https://github.com/himanshu748/omnidev)**: Native macOS assistant with cited local file and screenshot search, scoped code edits, tests, MCP tools, and optional local Ollama inference. [Case study](https://himanshu748.com/builds/omnidev/) · [Architecture](https://github.com/himanshu748/omnidev/blob/main/docs/ARCHITECTURE.md)
-- **[ContextFirewall](https://github.com/himanshu748/ContextFirewall)**: Memory trust checks that flag stale facts, contradictions, secrets, and unsupported claims before an agent uses recalled context. [Case study](https://himanshu748.com/builds/contextfirewall/)
-- **[Graft](https://github.com/himanshu748/graft-webmcp)**: Review semantic HTML evidence, generate WebMCP tool contracts, and verify deployed adapters. [Workbench](https://graft-webmcp.vercel.app) · [Case study](https://himanshu748.com/builds/graft/)
-- **[VOX](https://github.com/himanshu748/vox-zero-touch-os)**: Voice-to-plan support workflow with approvals, persisted results, and spoken briefings. Uses fictional tickets and simulated sends for the demo. [Case study](https://himanshu748.com/builds/vox/)
+- **[ContextFirewall](https://github.com/himanshu748/ContextFirewall)** flags stale facts, contradictions, and missing evidence when an agent recalls a memory. [Case study](https://himanshu748.com/builds/contextfirewall/) · [Contribute](https://github.com/himanshu748/ContextFirewall/blob/main/CONTRIBUTING.md)
+- **[AgentBench](https://github.com/himanshu748/agentbench)** tests prompt behavior. [Try the local mock mode](https://github.com/himanshu748/agentbench#quickstart) with canned responses before connecting a model.
+- **[DevSwarm](https://github.com/himanshu748/devswarm)** uses OpenTelemetry to trace how agents plan, build, and review an app. [Run contributor checks](https://github.com/himanshu748/devswarm/blob/main/CONTRIBUTING.md) without model credits.
+- **[Graft](https://github.com/himanshu748/graft-webmcp)** turns semantic HTML into proposed WebMCP tools. Review the source elements before exporting an adapter. [Workbench](https://graft-webmcp.vercel.app) · [Case study](https://himanshu748.com/builds/graft/)
+- **[OmniDev](https://github.com/himanshu748/omnidev)** searches local files and screenshots on macOS and cites the sources in its answers. [Architecture](https://github.com/himanshu748/omnidev/blob/main/docs/ARCHITECTURE.md) · [Case study](https://himanshu748.com/builds/omnidev/)
 
-**Products and developer experience**
+## Upstream contributions
 
-- **[FormOS](https://github.com/himanshu748/FormOS)**: Full-stack form builder with public forms, sharing, QR codes, submissions, and analytics. Next.js, tRPC, Drizzle, and PostgreSQL. [Demo](https://formos-beta.vercel.app)
-- **[otel-swarm](https://github.com/himanshu748/otel-swarm)**: Tracing multi-agent workflows, model fallbacks, and review decisions with OpenTelemetry and SigNoz. [Technical write-up](https://dev.to/himanshu_748/we-instrumented-an-ai-agent-swarm-with-signoz-and-its-own-telemetry-told-us-we-were-wrong-about-3fip)
+- **[Kestra](https://kestra.io/community/league/himanshu748)** has merged more than 60 of my PRs across code, tests, and documentation. One [improves error messages for invalid flows](https://github.com/kestra-io/kestra/pull/21450).
+- **[AssemblyAI](https://github.com/search?q=org%3AAssemblyAI+author%3Ahimanshu748+is%3Apr+is%3Amerged+merged%3A%3C%3D2026-12-29&type=pullrequests)** merged 20 of my PRs as of December 2026. I fixed [keyboard benchmark scoring in Blurt](https://github.com/AssemblyAI/blurt/pull/945) and [audio offset validation in the MCP server](https://github.com/AssemblyAI/assemblyai-mcp/pull/261).
+- **[Tinker Cloud](https://github.com/GMISWE/tinker-cloud/pulls?q=is%3Apr+is%3Amerged+author%3Ahimanshu748+merged%3A2026-12-01..2026-12-31)** merged nine of my PRs in December 2026, including a [fix for checkpoint size reporting](https://github.com/GMISWE/tinker-cloud/pull/440). I also published [`gmi-haystack`](https://github.com/himanshu748/gmi-haystack) to use GMI Cloud models in Haystack pipelines.
 
-More builds: [₹800 heat-aware planner](https://github.com/himanshu748/rs800) · [PR review tool](https://github.com/himanshu748/reviewcheap) · [Browser-based digit recognizer](https://github.com/himanshu748/pixel-digit-recognizer) · [All original repositories](https://github.com/himanshu748?tab=repositories&type=source)
+## Engineering notes
 
-## Open source and recognition
-
-- [Merged contributions to Kestra](https://github.com/search?q=org%3Akestra-io+author%3Ahimanshu748+is%3Apr+is%3Amerged&type=pullrequests), alongside fixes and integrations across developer tooling projects.
-- **Flatpack** won second place in the Agent Builder track at the [Livepeer Agent Hackathon 2026](https://atumera.com/hackathon).
-- [AMD DevMaster 2026 Excellent Award](https://www.amd.com/en/developer/resources/technical-articles/2026/lessons-from-the-amd-devmaster-hackathon.html), under team himanshu748.
-
-## Technical writing and DevRel
-
-I create integrations, API tutorials, demos, and documentation grounded in working code.
-
-- [EmbodiWeave: graph-enforced memory after agent failure](https://dev.to/himanshu_748/embodiweave-my-agent-read-its-own-failure-and-repeated-it-so-i-made-the-graph-enforce-it-4cd9)
-- [ToolTrap: when an agent trusted a fake support number](https://dev.to/himanshu_748/tooltrap-tool-results-are-data-wasnt-enough-25oh)
+- [How my agent repeated a failure it had already recorded](https://dev.to/himanshu_748/embodiweave-my-agent-read-its-own-failure-and-repeated-it-so-i-made-the-graph-enforce-it-4cd9)
+- [Why a support agent trusted a fake phone number](https://dev.to/himanshu_748/tooltrap-tool-results-are-data-wasnt-enough-25oh)
 - [Debugging a smolagents retry regression](https://dev.to/himanshu_748/the-smolagents-bug-that-made-my-agent-retry-the-same-valid-code-three-times-2aka)
+- [What OpenTelemetry revealed about a swarm of agents](https://dev.to/himanshu_748/we-instrumented-an-ai-agent-swarm-with-signoz-and-its-own-telemetry-told-us-we-were-wrong-about-3fip) · [Source](https://github.com/himanshu748/otel-swarm)
+- [How VOX turns a voice request into a plan for human review](https://himanshu748.com/builds/vox/) · [Demo code with simulated sends](https://github.com/himanshu748/vox-zero-touch-os)
 
-**Stack:** Python, TypeScript, FastAPI, Next.js, PostgreSQL, SwiftUI, MCP, WebMCP, Ollama, OpenTelemetry, Playwright, AWS, and Cloudflare.
+[More writing on DEV](https://dev.to/himanshu_748) · [All original repositories](https://github.com/himanshu748?tab=repositories&type=source)
+
+## Recognition
+
+- [Flatpack](https://github.com/himanshu748/flatpack) turns instructional videos into illustrated manuals. It placed **second in the Agent Builder track** at the [Livepeer Agent Hackathon 2026](https://atumera.com/hackathon).
+- Team **himanshu748** received an [AMD DevMaster 2026 Excellent Award](https://www.amd.com/en/developer/resources/technical-articles/2026/lessons-from-the-amd-devmaster-hackathon.html).
 
 ## Work together
 
-Have an agent integration, developer tool, web product, or technical documentation project that needs to ship?
-
-[Email me](mailto:jhahimanshu653@gmail.com) · [LinkedIn](https://www.linkedin.com/in/himanshu748/) · [X](https://x.com/jhahimanshu653) · [GitHub Sponsors](https://github.com/sponsors/himanshu748)
+I’m open to engineering, integration, and technical writing contracts. [Email me](mailto:jhahimanshu653@gmail.com) · [LinkedIn](https://www.linkedin.com/in/himanshu748/) · [X](https://x.com/jhahimanshu653)
 
 Thanks to [Cap](https://github.com/CapSoftware), my first GitHub sponsor.
